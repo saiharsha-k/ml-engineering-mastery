@@ -1,2 +1,5 @@
-# ml-engineering-mastery
-From ML fundamentals to production deployment, everything you need to become a production ML engineer
+# ML Engineering Mastery
+
+Reference-style practical implementation repository for machine learning engineering:
+concept-first, use case agnostic at the top level, with practical
+examples nested under each concept.
